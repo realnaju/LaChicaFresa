@@ -1,0 +1,161 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #ffffff; /* blanco de fondo */
+  color: #e75480; /* texto en rosa oscuro */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  min-height: 100vh;
+  
+}
+
+.navbar {
+  background-color: #ff69b4; /* rosa fuerte */
+  border: 2px solid #302e2e; /* borde negro */
+  box-shadow: 0 2px 5px rgba(31, 30, 30, 0.2); /* sombra suave */
+  padding: 10px;
+  background-image: url(img/fondo-barra.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* centra los enlaces */
+  gap: 20px;               /* espacio entre enlaces */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Barra superior fija */
+.navbar.top {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+/* Barra inferior fija */
+.navbar.bottom {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+header {
+  background-color: #ff69b4; /* rosa fuerte */
+  color: white;
+  padding: 20px;
+}
+
+.intro {
+  background-color: #ffc0cb; /* rosa claro */
+  padding: 40px;
+  border-radius: 10px;
+  margin: 20px auto;
+  width: 60%;
+}
+
+.contenedor {
+  display: flex;
+  min-height: 100vh;
+  flex-wrap: wrap;
+  justify-content: center;   /* centra horizontalmente */
+  align-items: stretch;       /* centra verticalmente */
+  gap: 20px;                 /* espacio entre los elementos */
+  margin: auto;
+  
+
+}
+
+.pilar {
+  width: 120px;               /* ancho fijo para que no se agranden demasiado */
+  background-color: #ffc0cb;  /* rosa claro de fondo */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex: 1 1 150px;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #000; /* borde negro */
+}
+
+.pilar img {
+    background-size: cover;
+    background-position: center;
+  width: 400px;              /* tamaño de las fotos tipo pilares :P */
+  height: auto;
+
+}
+
+.texto {
+  font-family: 'Tangerine', cursive;
+  font-size: 28px;
+  max-width: 400px;          /* ancho máximo del párrafo */
+  text-align: center;        /* centra el texto dentro del bloque */
+  background-color: #ffc0cb; /* rosa claro de fondo */
+  padding: 200px;
+  border: 2px solid #000; /* borde negro */
+  border-radius: 10px;
+}
+
+
+.imagen-carta {
+  display: block;
+  margin: 20px auto;     /* centrada */
+  max-width: 250px;      /* límite de ancho */
+  height: auto;          /* se adapta */
+  border-radius: 10px;
+  border: 2px solid #000;
+}
+
+/* Carta flotante */
+.carta {
+  font-family: 'Tangerine', cursive;
+  font-size: 28px;
+  position: fixed;            /* se mantiene fija en pantalla */
+  top: 50%;                   /* centrada verticalmente */
+  left: 50%;                  /* centrada horizontalmente */
+  transform: translate(-50%, -50%);
+  width: 60%;
+  max-width: 600px;
+  background: pink;
+  border: 2px solid #000;
+  border-radius: 10px;
+  display: none;              /* oculta al inicio */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 1000;              /* encima de todo */
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  opacity: 0;
+}
+
+.carta.abierta {
+  display: flex;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1); /* animación zoom */
+}
+
+#abrirCarta {
+  display: block;
+  margin: 20px auto;          /* centrado debajo del párrafo */
+  padding: 10px 20px;
+  background-color: pink;
+  border: 2px solid #000;
+  border-radius: 5px;
+  cursor: pointer;
+
+  font-family: 'Tangerine', cursive;
+  font-size: 28px;
+}
